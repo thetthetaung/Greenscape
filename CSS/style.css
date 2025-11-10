@@ -1,0 +1,33 @@
+:root{ --brand: #2e7d32; }
+
+/* Smooth scroll without JS */
+html { scroll-behavior: smooth; }
+
+/* Loader */
+#preloader{
+  position: fixed; inset: 0; display: grid; place-items: center;
+  background: #fff; z-index: 2000;
+  transition: opacity .5s ease, visibility .5s ease;
+}
+#preloader.fade-out { opacity: 0; visibility: hidden; }
+@media (prefers-reduced-motion: reduce){ #preloader { transition: none; } }
+
+/* Navbar scroll state (JS toggles .scrolled) */
+.navbar { background: transparent; transition: background-color .3s, box-shadow .3s; }
+.navbar.scrolled { background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+
+/* Hero */
+.hero{
+  min-height: 100vh; padding-top: 6rem; /* clear fixed navbar */
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  color: #1b5e20;
+}
+
+/* Section heading */
+.section-title { color: var(--brand); font-weight: 700; }
+
+/* Cards */
+.card img { height: 200px; object-fit: cover; }
+
+/* Contact */
+.contact { background: #f7fff7; }
